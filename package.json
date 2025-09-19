@@ -1,0 +1,27 @@
+{
+  "name": "transaction-summary",
+  "version": "1.0.0",
+  "description": "Aplicación para procesar y resumir transacciones financieras",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js",
+    "test:cucumber": "node run-cucumber.js",
+    "test:cucumber:html": "node node_modules/@cucumber/cucumber/bin/cucumber-js --require features/step_definitions/*.js --format html:cucumber-report.html",
+    "test:all": "npm run test && npm run test:cucumber"
+  },
+  "keywords": [
+    "transacciones",
+    "finanzas",
+    "resumen",
+    "nodejs"
+  ],
+  "author": "Estudiante UPC",
+  "license": "MIT",
+  "type": "commonjs",
+  "devDependencies": {
+    "@babel/register": "^7.28.3",
+    "@cucumber/cucumber": "^12.2.0",
+    "chai": "^6.0.1"
+  }
+}
